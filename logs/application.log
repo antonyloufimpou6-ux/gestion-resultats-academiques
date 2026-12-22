@@ -1,0 +1,7 @@
+2026-12-22 17:35:29,358 | INFO | Démarrage de l'application.
+2026-12-22 17:35:29,369 | INFO | Moyenne calculée pour ETU001 : 15.00
+2026-12-22 17:35:29,370 | WARNING | Aucune note disponible pour l'étudiant ETU002 (Brice Loemba).
+2026-12-22 17:35:29,371 | ERROR | Refus d'inscription : Note hors limites [0, 20] : 24
+2026-12-22 17:35:29,371 | ERROR | Recherche échouée : Étudiant introuvable : ETU999
+2026-12-22 17:35:29,372 | INFO | Moyenne générale : 15.00
+2026-12-22 17:35:29,372 | INFO | Fin de l'application.
